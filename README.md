@@ -2,13 +2,7 @@
 
 A radial, keyboard-driven app launcher for Hyprland, built with Quickshell.
 
-```
-              [ TARGET ACQUIRED ]
-                   BROWSER
-                   -------
-                  $ chromium
-                READY // ENTER
-```
+See it in action: https://x.com/iamdothash/status/2053882286131585069
 
 ## Quick start
 
