@@ -1,8 +1,25 @@
 # Omarchy Quick Apps
 
-A radial, keyboard-driven app launcher for Hyprland, built with Quickshell.
+A collection of radial, keyboard-driven app launchers for Hyprland, built with Quickshell.
 
-See it in action: https://x.com/iamdothash/status/2053882286131585069
+![All themes](screenshots/montage.png)
+
+[Watch the preview (preview.mp4)](preview.mp4) -- or see the original [post on X](https://x.com/iamdothash/status/2053882286131585069).
+
+## Themes
+
+| Preview | Folder | Style |
+| --- | --- | --- |
+| <img src="screenshots/ironman.png" width="240"> | `ironman/` | Tony Stark HUD: cogs orbiting a glowing core, rotating tick band |
+| <img src="screenshots/tron.png" width="240"> | `tron/` | Black grid + neon cyan, sharp corners, perspective floor |
+| <img src="screenshots/terminal.png" width="240"> | `terminal/` | Green-phosphor CRT, ASCII box, blinking cursor, vertical list |
+| <img src="screenshots/zen.png" width="240"> | `zen/` | Kanagawa Lotus paper, ink circles, vermillion seal |
+| <img src="screenshots/vaporwave.png" width="240"> | `vaporwave/` | Sunset gradient, retro sun, neon halo selector |
+| <img src="screenshots/cyberpunk.png" width="240"> | `cyberpunk/` | Yellow + magenta hazard stripes, skewed tiles, glitch sweep |
+| <img src="screenshots/stargate.png" width="240"> | `stargate/` | 39-segment stone ring with glyphs, chevron locks, event horizon |
+| <img src="screenshots/hexgrid.png" width="240"> | `hexgrid/` | Neutral honeycomb, per-app accent, no chrome |
+| <img src="screenshots/medieval.png" width="240"> | `medieval/` | Parchment + blackletter + red wax seal, illuminated dropcap |
+| <img src="screenshots/coffee.png" width="240"> | `coffee/` | Cream paper, coffee stains, latte-art mug, hand-lettered serif |
 
 ## Quick start
 
@@ -12,14 +29,14 @@ See it in action: https://x.com/iamdothash/status/2053882286131585069
 
    ```bash
    mkdir -p ~/.config/omarchy-quickapps
-   cp apps.example.json ~/.config/omarchy-quickapps/apps.json
+   cp ironman/apps.example.json ~/.config/omarchy-quickapps/apps.json
    ```
 
 4. Edit `~/.config/omarchy-quickapps/apps.json` to reflect what you actually have installed.
 5. Run it:
 
    ```bash
-   quickshell -p shell.qml
+   quickshell -p ironman/shell.qml
    ```
 
 If you skip step 3, the bundled `apps.example.json` is used as fallback.
@@ -29,7 +46,7 @@ If you skip step 3, the bundled `apps.example.json` is used as fallback.
 Add to `~/.config/hypr/hyprland.conf`:
 
 ```
-bind = SUPER, space, exec, quickshell -p /path/to/OmarchyQuickApps/shell.qml
+bind = SUPER, space, exec, quickshell -p /path/to/OmarchyQuickApps/ironman/shell.qml
 ```
 
 The overlay takes exclusive keyboard focus while open and dismisses on Esc, backdrop click, or after a launch.
@@ -74,10 +91,10 @@ The launcher spawns your `exec` via `setsid -f` so the child survives Quickshell
 
 | File | Role |
 | --- | --- |
-| `shell.qml` | Entry point. Run with `quickshell -p shell.qml` |
-| `Cog.qml` | Hex tile for each app (icon, label, focus glow) |
-| `HudRing.qml` | Decorative concentric rings and rotating tick band |
-| `apps.example.json` | Fallback config, used when no user config exists |
+| `ironman/shell.qml` | Entry point. Run with `quickshell -p ironman/shell.qml` |
+| `ironman/Cog.qml` | Hex tile for each app (icon, label, focus glow) |
+| `ironman/HudRing.qml` | Decorative concentric rings and rotating tick band |
+| `ironman/apps.example.json` | Fallback config, used when no user config exists |
 
 ## Troubleshooting
 
