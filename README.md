@@ -15,7 +15,6 @@ A collection of radial, keyboard-driven app launchers for Hyprland, built with Q
 | <img src="screenshots/terminal.png" width="240"> | `terminal/` | Green-phosphor CRT, ASCII box, blinking cursor, vertical list |
 | <img src="screenshots/zen.png" width="240"> | `zen/` | Kanagawa Lotus paper, ink circles, vermillion seal |
 | <img src="screenshots/vaporwave.png" width="240"> | `vaporwave/` | Sunset gradient, retro sun, neon halo selector |
-| <img src="screenshots/cyberpunk.png" width="240"> | `cyberpunk/` | Yellow + magenta hazard stripes, skewed tiles, glitch sweep |
 | <img src="screenshots/stargate.png" width="240"> | `stargate/` | 39-segment stone ring with glyphs, chevron locks, event horizon |
 | <img src="screenshots/hexgrid.png" width="240"> | `hexgrid/` | Neutral honeycomb, per-app accent, no chrome |
 | <img src="screenshots/medieval.png" width="240"> | `medieval/` | Parchment + blackletter + red wax seal, illuminated dropcap |
